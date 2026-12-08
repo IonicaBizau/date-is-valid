@@ -11,3 +11,12 @@ tester.describe("date-is-valid", t => {
         t.expect(isValid("bar")).toBe(false);
     });
 });
+
+tester.describe("date-is-valid with unsupported inputs", t => {
+    t.should("return false for non-date values", () => {
+        t.expect(isValid(null)).toBe(false);
+        t.expect(isValid(undefined)).toBe(false);
+        t.expect(isValid({})).toBe(false);
+        t.expect(isValid(42)).toBe(false);
+    });
+});
