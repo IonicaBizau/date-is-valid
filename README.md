@@ -35,11 +35,12 @@ console.log(dateIsInvalid("2023-10-01T16:01:52.525Z"));
 
 ## :memo: Documentation
 
-### `dateIsValid(d)`
+### `dateIsValid(date)` <sup><small><kbd>function</kbd></small></sup>
+
 Check if a date is invalid or not.
 
 #### Params
-- **Date|ISOString** `d`: The input date.
+- **Date | ISOString** `date`: The input date.
 
 #### Return
 - **Boolean** `true` if the date is valid, `false` otherwise.

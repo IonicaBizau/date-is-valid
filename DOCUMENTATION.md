@@ -2,11 +2,12 @@
 
 You can see below the API reference of this module.
 
-### `dateIsValid(d)`
+### `dateIsValid(date)` <sup><small><kbd>function</kbd></small></sup>
+
 Check if a date is invalid or not.
 
 #### Params
-- **Date|ISOString** `d`: The input date.
+- **Date | ISOString** `date`: The input date.
 
 #### Return
 - **Boolean** `true` if the date is valid, `false` otherwise.
